@@ -1,0 +1,10 @@
+{
+    "id": "1",
+    "nombre": "Pixar Animation Studios",
+    "fecha_fundación": "3 de febrero de 1986",
+    "fundadores": "Edwin Catmull, Alvy Ray Smith, Steve Jobs",
+    "industria": "Entretenimiento / Animación",
+    "premios": "Óscar al Mejor Largometraje Animado, Premios BAFTA",
+    "biografía": "Pixar Animation Studios es un estudio de animación por computadora con sede en Emeryville, California, Estados Unidos. Fundado originalmente como parte de Lucasfilm, fue adquirido por Apple cofundador Steve Jobs en 1986 y luego comprado por The Walt Disney Company en 2006. Es pionero en el uso de gráficos por computadora para largometrajes animados y es reconocido mundialmente por su innovación técnica y narrativa. Pixar ha producido numerosas películas galardonadas, entre ellas Toy Story (la primera película animada completamente por computadora), Monsters, Inc., Finding Nemo, The Incredibles, Ratatouille, WALL·E, Up, Inside Out y Coco. El estudio ha sido clave en la evolución de la animación digital y ha ganado múltiples premios Óscar y otros reconocimientos internacionales.",
+    "imagen_sede": "/images/studios/Pixar.jpg"
+}
