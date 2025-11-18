@@ -1,0 +1,12 @@
+{
+    "id": "10",
+    "título": "Mi vecino Totoro",
+    "año": 1988,
+    "duración": "86 minutos",
+    "sinopsis": "En los años 50, una familia japonesa se traslada al campo. Las dos hijas, Satsuki y Mei, entablan amistad con Totoro, un espíritu del bosque. El padre es un profesor universitario que estimula la imaginación de sus hijas relatándoles fábulas e historias mágicas sobre duendes, fantasmas y espíritus protectores de los hogares, mientras la madre se encuentra enferma en el hospital.",
+    "calificación": 7.7,
+    "imagen_portada": "/images/films/Totoro.jpg",
+    "estudio_id": "4",
+    "director_id": "7",
+    "precio": 3500
+}
