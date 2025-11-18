@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
     "id": "5",
     "nombre": "Andrew Adamson",
@@ -5,4 +6,13 @@
     "nacionalidad": "Neozelandés",
     "biografía": "Es un director de cine neozelandés formado principalmente en Los Ángeles, California, donde realizó películas de animación como las dos primeras entregas de Shrek, por las cuales recibió nominaciones a los premios Óscar. Fue director, productor ejecutivo y guionista en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe, rodada en Nueva Zelanda principalmente, en los alrededores de Auckland y en la Isla Sur donde fue filmada también la trilogía cinematográfica de El Señor de los Anillos de Peter Jackson. También trabajó en Batman Forever y Batman y Robin como supervisor de los efectos visuales.Se hizo miembro de la Orden del Mérito de Nueva Zelanda en la lista honoraria del cumpleaños de la reina de 2006.",
     "imagen_retrato": "/images/directors/Andrew_Adamson.jpg"
+=======
+{
+    "id": "5",
+    "nombre": "Andrew Adamson",
+    "fecha_nacimiento": "1 de diciembre de 1966",
+    "nacionalidad": "Neozelandés",
+    "biografía": "Es un director de cine neozelandés formado principalmente en Los Ángeles, California, donde realizó películas de animación como las dos primeras entregas de Shrek, por las cuales recibió nominaciones a los premios Óscar. Fue director, productor ejecutivo y guionista en The Chronicles of Narnia: The Lion, the Witch and the Wardrobe, rodada en Nueva Zelanda principalmente, en los alrededores de Auckland y en la Isla Sur donde fue filmada también la trilogía cinematográfica de El Señor de los Anillos de Peter Jackson. También trabajó en Batman Forever y Batman y Robin como supervisor de los efectos visuales.Se hizo miembro de la Orden del Mérito de Nueva Zelanda en la lista honoraria del cumpleaños de la reina de 2006.",
+    "imagen_retrato": "/images/directors/Andrew_Adamson.jpg"
+>>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d
 }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
     "id": "6",
     "título": "Tarzán",
@@ -9,4 +10,16 @@
     "estudio_id": "2",
     "director_id": "4",
     "precio": 3500
+=======
+{
+    "id": "6",
+    "título": "Tarzán",
+    "año": 1999,
+    "duración": "84 minutos",
+    "sinopsis": "Cuando Kala, una gorila hembra, encuentra un niño huérfano en la jungla, decide adoptarlo como su propio hijo a pesar de la oposición de Kerchak, el jefe de la manada. Junto a Terk, un gracioso mono y Tantor, un elefante algo neurótico, Tarzán crecerá en la jungla desarrollando los instintos de los animales y aprendiendo a deslizarse entre los árboles a velocidad de vértigo. Pero cuando una expedición se adentra en la jungla y Tarzán conoce a Jane, descubrirá quién es realmente y cuál es el mundo al que pertenece",
+    "calificación": 6.9,
+    "imagen_portada": "/images/films/Tarzan.jpg",
+    "estudio_id": "2",
+    "director_id": "4"
+>>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d
 }
