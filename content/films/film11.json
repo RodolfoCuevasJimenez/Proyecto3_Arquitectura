@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
     "id": "11",
     "título": "El castillo ambulante",
@@ -10,16 +9,4 @@
     "estudio_id": "4",
     "director_id": "7",
     "precio": 3500
-=======
-{
-    "id": "11",
-    "título": "El castillo ambulante",
-    "año": 2004,
-    "duración": "119 minutos",
-    "sinopsis": "Narra la historia de Sophie, una joven sobre la que pesa una horrible maldición que le confiere el aspecto de una anciana. Sophie decide pedir ayuda al mago Howl, que vive en un castillo ambulante, pero tal vez sea Howl quien necesite la ayuda de Sophie.",
-    "calificación": 7.8,
-    "imagen_portada": "/images/films/Castillo_Ambulante.jpg",
-    "estudio_id": "4",
-    "director_id": "7"
->>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d
 }

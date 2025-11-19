@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
     "id": "4",
     "nombre": "Studio Ghibli",
@@ -9,15 +8,3 @@
     "biografía": "Studio Ghibli es un prestigioso estudio japonés de animación fundado en 1985 por Hayao Miyazaki, Isao Takahata y Toshio Suzuki. Es reconocido mundialmente por su estilo artístico único, su narrativa profunda y su enfoque en temas ambientales, sociales y humanos. Entre sus películas más emblemáticas se encuentran Mi vecino Totoro, La princesa Mononoke, El viaje de Chihiro (ganadora del Óscar) y El castillo ambulante. Studio Ghibli ha influido de manera significativa en la animación global y mantiene un legado de excelencia creativa y técnica.",
     "imagen_sede": "/images/studios/Studio_Ghibli.jpg"
 }
-=======
-{
-    "id": "4",
-    "nombre": "Studio Ghibli",
-    "fecha_fundación": "15 de junio de 1985",
-    "fundadores": "Hayao Miyazaki, Isao Takahata, Toshio Suzuki",
-    "industria": "Entretenimiento / Animación",
-    "premios": "Óscar al Mejor Largometraje Animado, Premios Annie, León de Oro Honorífico",
-    "biografía": "Studio Ghibli es un prestigioso estudio japonés de animación fundado en 1985 por Hayao Miyazaki, Isao Takahata y Toshio Suzuki. Es reconocido mundialmente por su estilo artístico único, su narrativa profunda y su enfoque en temas ambientales, sociales y humanos. Entre sus películas más emblemáticas se encuentran Mi vecino Totoro, La princesa Mononoke, El viaje de Chihiro (ganadora del Óscar) y El castillo ambulante. Studio Ghibli ha influido de manera significativa en la animación global y mantiene un legado de excelencia creativa y técnica.",
-    "imagen_sede": "/images/studios/Studio_Ghibli.jpg"
-}
->>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d

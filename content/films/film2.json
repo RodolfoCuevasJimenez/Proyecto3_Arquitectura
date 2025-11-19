@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
     "id": "2",
     "título": "Cars",
@@ -10,16 +9,4 @@
     "estudio_id": "1",
     "director_id": "1",
     "precio": 3500
-=======
-{
-    "id": "2",
-    "título": "Cars",
-    "año": 2006,
-    "duración": "116 minutos",
-    "sinopsis": "El aspirante a campeón de carreras Rayo McQueen parece que está a punto de conseguir el éxito, la fama y todo lo que había soñado, hasta que por error toma un desvío inesperado en la polvorienta y solitaria Ruta 66. Su actitud arrogante se desvanece cuando llega a una pequeña comunidad olvidada que le enseña las cosas importantes de la vida que había olvidado.",
-    "calificación": 6.2,
-    "imagen_portada": "/images/films/Cars.jpg",
-    "estudio_id": "1",
-    "director_id": "1"
->>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d
 }

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
     "id": "4",
     "título": "Los Increíbles",
@@ -10,16 +9,4 @@
     "estudio_id": "1",
     "director_id": "2",
     "precio": 3500
-=======
-{
-    "id": "4",
-    "título": "Los Increíbles",
-    "año": 2004,
-    "duración": "115 minutos",
-    "sinopsis": "Bob Parr era uno de los más grandes superhéroes del mundo (también se le conocía como 'Mr. Increíble'), salvaba vidas y luchaba contra villanos a diario. Han pasado 15 años, y Bob y su mujer (una famosa ex-superheroína por derecho propio) han adoptado una identidad civil y se han retirado a la periferia para llevar una vida normal con sus tres hijos. Bob se dedica a comprobar los plazos de las reclamaciones de seguros y lucha contra el aburrimiento y los michelines. Está deseando volver a entrar en acción, así que cuando recibe una misteriosa comunicación que le ordena dirigirse a una remota isla para cumplir una misión de alto secreto, no se lo piensa dos veces.",
-    "calificación": 7.0,
-    "imagen_portada": "/images/films/Increibles.jpg",
-    "estudio_id": "1",
-    "director_id": "2"
->>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d
 }

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
     "id": "3",
     "nombre": "DreamWorks Animation",
@@ -9,15 +8,3 @@
     "biografía": "DreamWorks Animation es un estudio estadounidense de animación fundado en 1994 por Steven Spielberg, Jeffrey Katzenberg y David Geffen. Es conocido por su enfoque en la animación digital por computadora y por crear franquicias exitosas como Shrek, Madagascar, Kung Fu Panda y Cómo entrenar a tu dragón. Desde 2016 es una subsidiaria de Universal Pictures, parte de NBCUniversal. DreamWorks Animation se ha destacado por su estilo narrativo innovador, humor característico y su impacto global en la industria de la animación.",
     "imagen_sede": "/images/studios/DreamWorks.jpg"
 }
-=======
-{
-    "id": "3",
-    "nombre": "DreamWorks Animation",
-    "fecha_fundación": "12 de octubre de 1994",
-    "fundadores": "Steven Spielberg, Jeffrey Katzenberg, David Geffen",
-    "industria": "Entretenimiento / Animación",
-    "premios": "Óscar al Mejor Largometraje Animado, Premios Annie, Globos de Oro",
-    "biografía": "DreamWorks Animation es un estudio estadounidense de animación fundado en 1994 por Steven Spielberg, Jeffrey Katzenberg y David Geffen. Es conocido por su enfoque en la animación digital por computadora y por crear franquicias exitosas como Shrek, Madagascar, Kung Fu Panda y Cómo entrenar a tu dragón. Desde 2016 es una subsidiaria de Universal Pictures, parte de NBCUniversal. DreamWorks Animation se ha destacado por su estilo narrativo innovador, humor característico y su impacto global en la industria de la animación.",
-    "imagen_sede": "/images/studios/DreamWorks.jpg"
-}
->>>>>>> d52016aa3686dd81cb2826d0603659c9a89fea3d
